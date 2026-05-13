@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Computer Shop - Premium Computers & Accessories</title>
+    <meta name="description"
+        content="Computer Shop - Your trusted computer shop in Cambodia. Laptops, desktops, and accessories at best prices." />
+ 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+   
+    <link rel="stylesheet" href="style/styles.css" />
+</head>
+
+<body>
+   
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="images/logo_shop.webp" alt="TechShop KH Logo" width="50" height="50"
+                    class="d-inline-block align-text-top me-2">
+                <span class="fw-bold text-dark">Computer Shop</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active fw-medium" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-medium" href="products.html">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-medium" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-medium" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item ms-lg-2">
+                        <a class="nav-link fw-medium position-relative" href="cart.html">
+                            <i class="bi bi-cart3"></i> Cart
+                            <span
+                                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+                                id="cart-count">
+                                0
+                            </span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    
+    <section class="hero py-5 mt-5">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h1 class="display-4 fw-bold mb-3">Your Trusted Computer Store in Cambodia</h1>
+                    <p class="lead mb-4">Premium laptops, powerful desktops, and essential accessories at unbeatable
+                        prices.</p>
+                    <a href="products.html" class="btn btn-primary btn-lg rounded-pill px-4">Shop Now</a>
+                </div>
+                <div class="col-lg-6">
+                    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+                        <div class="carousel-inner rounded-4 shadow-lg">
+                            <div class="carousel-item active">
+                                <img src="images/premium_labtop-1.png" class="d-block w-100 hero-img"
+                                    alt="Premium Laptop 1">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="images/premium_labtop-2.png" class="d-block w-100 hero-img"
+                                    alt="Premium Laptop 2">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="images/premium_labtop-3.png" class="d-block w-100 hero-img"
+                                    alt="Premium Laptop 3">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="images/premium_labtop-4.png" class="d-block w-100 hero-img"
+                                    alt="Premium Laptop 4">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+ 
+    <section class="features py-5 bg-white">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 bg-light p-4 text-center hover-card">
+                        <div
+                            class="feature-icon mb-3 mx-auto d-flex align-items-center justify-content-center text-white rounded-circle">
+                        
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <rect x="1" y="3" width="15" height="13"></rect>
+                                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                                <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                                <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                            </svg>
+                        </div>
+                        <h3 class="h4">Fast Delivery</h3>
+                        <p class="text-muted">Free delivery across Phnom Penh. Nationwide shipping available.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 bg-light p-4 text-center hover-card">
+                        <div
+                            class="feature-icon mb-3 mx-auto d-flex align-items-center justify-content-center text-white rounded-circle">
+                          
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                <path d="M9 12l2 2 4-4"></path>
+                            </svg>
+                        </div>
+                        <h3 class="h4">Official Warranty</h3>
+                        <p class="text-muted">1-3 years warranty on all products from authorized brands.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 bg-light p-4 text-center hover-card">
+                        <div
+                            class="feature-icon mb-3 mx-auto d-flex align-items-center justify-content-center text-white rounded-circle">
+                         
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
+                                <path
+                                    d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z">
+                                </path>
+                            </svg>
+                        </div>
+                        <h3 class="h4">24/7 Support</h3>
+                        <p class="text-muted">Technical support and after-sales service guaranteed.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  
+    <section class="categories-preview py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold text-dark">Shop by Category</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <a href="products.html#laptops"
+                        class="card border-0 text-white overflow-hidden category-card h-100">
+                        <img src="images/labtop.png" class="card-img h-100 object-fit-cover" alt="Laptops">
+                        <div class="card-img-overlay d-flex flex-column justify-content-end bg-gradient-overlay">
+                            <h3 class="card-title h4">Laptops</h3>
+                            <p class="card-text">From $399</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-md-4">
+                    <a href="products.html#desktops"
+                        class="card border-0 text-white overflow-hidden category-card h-100">
+                        <img src="images/desktop.png" class="card-img h-100 object-fit-cover" alt="Desktops">
+                        <div class="card-img-overlay d-flex flex-column justify-content-end bg-gradient-overlay">
+                            <h3 class="card-title h4">Desktops</h3>
+                            <p class="card-text">From $599</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-md-4">
+                    <a href="products.html#accessories"
+                        class="card border-0 text-white overflow-hidden category-card h-100">
+                        <img src="images/accessories.png" class="card-img h-100 object-fit-cover" alt="Accessories">
+                        <div class="card-img-overlay d-flex flex-column justify-content-end bg-gradient-overlay">
+                            <h3 class="card-title h4">Accessories</h3>
+                            <p class="card-text">From $15</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="footer bg-dark text-light py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-5 col-md-6">
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="images/logo_shop.webp" alt="Computer Shop" width="40" height="40" class="me-2">
+                        <h3 class="h5 m-0">Computer Shop</h3>
+                    </div>
+                    <p class="text-secondary">Your one-stop shop for computers and accessories in Cambodia.</p>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="h6 text-primary mb-3">Quick Links</h4>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html"
+                                class="text-secondary text-decoration-none hover-white">Home</a></li>
+                        <li class="mb-2"><a href="products.html"
+                                class="text-secondary text-decoration-none hover-white">Products</a></li>
+                        <li class="mb-2"><a href="about.html"
+                                class="text-secondary text-decoration-none hover-white">About</a></li>
+                        <li class="mb-2"><a href="contact.html"
+                                class="text-secondary text-decoration-none hover-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-12">
+                    <h4 class="h6 text-primary mb-3">Contact Info</h4>
+                    <p class="mb-2 text-secondary">Tuek Thla, Phnom Penh, Cambodia</p>
+                    <p class="mb-2 text-secondary">Phone: +855 96 704 7051</p>
+                    <p class="mb-2 text-secondary">Email: sornuchy@gmail.com</p>
+                </div>
+            </div>
+            <div class="border-top border-secondary mt-4 pt-4 text-center">
+                <p class="mb-0 text-secondary small">&copy; 2025 Computer Shop. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+  
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/products.js?v=2"></script>
+    <script src="js/cart.js?v=2"></script>
+    <script src="js/main.js?v=2"></script>
+</body>
+
+</html>
